@@ -46,3 +46,11 @@ Run the pipeline to train the model and generate the evaluation dashboard:
 ```bash
 python main.py
 ```
+
+---
+
+## Results
+
+Upon execution, the script trains the model and outputs the following analysis dashboard:
+
+![Speaker Identification Results](speaker_identification_results.png)
